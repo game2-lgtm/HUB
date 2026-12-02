@@ -1,0 +1,6 @@
+{
+  "name": "Oddlot",
+  "description": "A playful web games hub featuring Wordle, Krillion, Infinite Alchemy, and Spend a Billion — each with Daily and Unlimited modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
